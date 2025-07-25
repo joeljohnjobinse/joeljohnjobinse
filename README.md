@@ -1,9 +1,9 @@
 ## Hi, I'm Joel ☺️
 
-🧠 Artificial Intelligence and Machine Learning student at Saveetha Engineering College
-🎬 Aspiring Filmmaker
-👨‍💻 Always trying to create interesting and useful projects!
-✍️ Writing all the time - stories, poetry or code!
+🧠 Artificial Intelligence and Machine Learning student at Saveetha Engineering College<br/>
+🎬 Aspiring Filmmaker<br/>
+👨‍💻 Always trying to create interesting and useful projects!<br/>
+✍️ Writing all the time - stories, poetry or code!<br/>
 
 -------------------------------------------------------------------------------------------------------------------
 
