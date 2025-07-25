@@ -1,4 +1,3 @@
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/3610b303-ecdc-4d1d-93ad-40c74d4a2744" />
 ## Hi, I'm Joel ☺️
 
 🧠 Artificial Intelligence and Machine Learning student at Saveetha Engineering College
