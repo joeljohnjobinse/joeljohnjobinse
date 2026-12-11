@@ -132,12 +132,11 @@ My interests sit across **machine learning, data science, data engineering, and 
 
 <div align="center">
 
-<a href="https://github.com/joeljohnjobinse">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=joeljohnjobinse&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=BC8CFF&text_color=C9D1D9" alt="Joel's GitHub statistics" />
-</a>
-<a href="https://github.com/joeljohnjobinse">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joeljohnjobinse&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
-</a>
+<!-- GitHub Stats -->
+<img src="https://github-stats-extended.vercel.app/api?username=joeljohnjobinse&show_icons=true&theme=radical&rank_icon=github&include_all_commits=true" />
+
+<!-- Top Languages -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=joeljohnjobinse&layout=compact&langs_count=8&theme=radical" />
 
 <br/>
 
