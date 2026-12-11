@@ -111,6 +111,7 @@ A few projects that represent the areas I enjoy exploring. Each title links to i
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=joeljohnjobinse&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Joel's GitHub statistics" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joeljohnjobinse&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=joeljohnjobinse&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
