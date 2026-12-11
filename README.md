@@ -146,9 +146,6 @@ My interests sit across **machine learning, data science, data engineering, and 
 </a>
 
 </div>
-
-> If a statistics card is temporarily unavailable, try refreshing the profile later. These cards are rendered by third-party services, not GitHub itself.
-
 ---
 
 ## 🎬 Beyond code
