@@ -1,20 +1,90 @@
-## Hi, I'm Joel ☺️
+<!--
+  Joel John Jobinse — GitHub Profile README
+  External visuals: Capsule Render, Shields.io, Skill Icons,
+  GitHub Readme Stats, and GitHub Streak Stats.
+--><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:1E3A8A&height=190&section=header&text=Joel%20John%20Jobinse&fontSize=42&fontColor=F8FAFC&fontAlignY=36&desc=AI%20%7C%20Data%20%7C%20Engineering&descAlignY=58&descSize=17&animation=fadeIn" alt="Joel John Jobinse — AI, Data, Engineering" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+useful+things+with+data+and+code.;Exploring+machine+learning+%26+intelligent+systems.;Learning+by+building%2C+breaking%2C+and+improving." alt="A short animated introduction" /><p>
+  <a href="https://www.linkedin.com/in/joeljohnjobinse/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:joeljobinse@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/joeljohnjobinse"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p></div>About me
+I'm an Artificial Intelligence undergraduate interested in turning ideas into practical software — from data pipelines and machine learning experiments to developer tools and full-stack applications.
 
-🧠 Artificial Intelligence and Machine Learning student at Saveetha Engineering College<br/>
-🎬 Aspiring Filmmaker<br/>
-👨‍💻 Always trying to create interesting and useful projects!<br/>
-✍️ Writing all the time - stories, poetry or code!<br/>
+I like understanding how things work, building them hands-on, and documenting what I learn along the way.
+- Interests: Data Engineering, Machine Learning, Data Science, and Python development
+- Currently exploring: PySpark, cloud data platforms, deep learning, and research
+- I enjoy: Building useful tools, experimenting with ideas, and contributing to open-source projects
+- Away from the keyboard: Filmmaking, visual storytelling, and writing
+Selected projects
+A few projects that represent the areas I enjoy exploring. Each title links to its repository.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeljohnjobinse/rapidds">rapidds</a></h3>
+      <p><strong>An explainable data analysis and cleaning toolkit for Python.</strong></p>
+      <p>A guided dataset companion built around <strong>Detect → Suggest → Execute</strong>. It profiles datasets, surfaces data-quality issues, recommends next steps, and supports conservative, auditable cleaning workflows.</p>
+      <p><sub>Python · Pandas · NumPy · Scikit-learn</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeljohnjobinse/pricepulse">PricePulse</a></h3>
+      <p><strong>Retail pricing and sales analytics powered by AWS.</strong></p>
+      <p>A retail analytics platform exploring a layered data lake architecture, ingestion workflows, and an application interface for catalog, pricing, and analytics.</p>
+      <p><sub>AWS S3 · Lambda · Glue · Athena · Next.js</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeljohnjobinse/UPI_Fraud_Detection">UPI Fraud Detection</a></h3>
+      <p><strong>A multi-model digital payment fraud detection project.</strong></p>
+      <p>Combines user-behaviour anomaly detection, digital-signature verification, and phishing/QR-code analysis to flag potentially suspicious activity.</p>
+      <p><sub>Python · Scikit-learn · Streamlit · OpenCV</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeljohnjobinse/worldcup2026hub">WC2026 Friends Hub</a></h3>
+      <p><strong>A community hub for the 2026 football World Cup.</strong></p>
+      <p>A web application with match schedules, predictions, leaderboards, user accounts, and a deployed experience.</p>
+      <p><sub>JavaScript · Firebase · Firestore · Vercel</sub></p>
+      <p><a href="https://worldcup2026friendshub.vercel.app/">Live demo ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeljohnjobinse/pocketgrowth">PocketGrowth</a></h3>
+      <p><strong>A personal finance application built collaboratively.</strong></p>
+      <p>Explores allowance management, locked savings, transfers, investment tracking, and transaction history.</p>
+      <p><sub>React · Node.js · Express · MongoDB</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeljohnjobinse/Deep-Learning-with-PyTorch">Deep Learning with PyTorch</a></h3>
+      <p><strong>Hands-on deep learning practice.</strong></p>
+      <p>A collection of exercises focused on tensor operations and building understanding of neural-network fundamentals.</p>
+      <p><sub>Python · PyTorch · NumPy</sub></p>
+    </td>
+  </tr>
+</table>Technologies & tools
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,java,js,html,css,django,react,nextjs,nodejs,postgres,mysql,mongodb,aws,git,github,vscode&perline=9" alt="Technology icons: Python, Java, JavaScript, HTML, CSS, Django, React, Next.js, Node.js, PostgreSQL, MySQL, MongoDB, AWS, Git, GitHub, VS Code" />
+  </a>
+</p>Data & Machine Learning
 
--------------------------------------------------------------------------------------------------------------------
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/trijo2710) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/joel-john-jobinse-0b850b2a4) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:joeljobinse@gmail.com) 
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=joeljohnjobinse&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=joeljohnjobinse&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=joeljohnjobinse&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+Cloud & analytics
+
+
+
+
+
+GitHub at a glance
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=joeljohnjobinse&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Joel's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joeljohnjobinse&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" /><img src="https://streak-stats.demolab.com?user=joeljohnjobinse&hide_border=true&theme=transparent" alt="GitHub contribution streak" /></div>Beyond code
+Technology is one way I like to create. I'm also interested in filmmaking, storytelling, and visual design — different ways of turning an idea into something people can experience.
+Connect
+- LinkedIn: joel-john-jobinse
+- Email: joeljobinse@gmail.com
+- GitHub: @joeljohnjobinse
+<div align="center">Curiosity drives the work. Building makes it real.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:172554,100:0F172A&height=100&section=footer" alt="Decorative footer wave" /></div>
